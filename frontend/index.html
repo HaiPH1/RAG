@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Chat Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 RAG Chat Assistant</h1>
+            <p class="subtitle">Trợ lý AI với khả năng tra cứu từ kho tri thức</p>
+        </header>
+
+        <div class="chat-container">
+            <div id="chat-messages" class="chat-messages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <p>Xin chào! Tôi là trợ lý AI. Bạn có thể hỏi tôi bất cứ điều gì và tôi sẽ tra cứu thông tin từ kho tri thức để trả lời bạn.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <input 
+                    type="text" 
+                    id="user-input" 
+                    placeholder="Nhập câu hỏi của bạn..." 
+                    autocomplete="off"
+                />
+                <button id="send-button" class="send-button">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="loading" class="loading" style="display: none;">
+                <div class="spinner"></div>
+                <span>Đang xử lý...</span>
+            </div>
+        </div>
+
+        <button id="clear-button" class="clear-button">🗑️ Xóa lịch sử</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
